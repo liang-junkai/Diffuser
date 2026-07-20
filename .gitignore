@@ -9,7 +9,8 @@ venv/
 .env
 .idea/
 .vscode/
-outputs/
+outputs/*
+!outputs/.gitkeep
 *.png
 *.jpg
 *.jpeg
