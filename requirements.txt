@@ -1,0 +1,15 @@
+torch>=2.1.0
+torchvision>=0.16.0
+diffusers>=0.27.0
+transformers>=4.38.0
+accelerate>=0.27.0
+safetensors>=0.4.0
+Pillow>=10.0.0
+numpy>=1.24.0
+pyyaml>=6.0
+tqdm>=4.66.0
+# Optional: INT8 weight packing helpers (used when available)
+# bitsandbytes>=0.43.0
+# Optional HTTP serving demo
+# fastapi>=0.110.0
+# uvicorn>=0.27.0
